@@ -1,0 +1,96 @@
+/* Configurações básicas e cores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+:root {
+    --azul-escuro: #003366;
+    --azul-principal: #0077b6;
+    --azul-claro: #caf0f8;
+    --branco: #ffffff;
+}
+
+/* Deixa a rolagem suave quando clica no menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Menu do topo */
+header {
+    background-color: var(--azul-escuro);
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo { color: var(--branco); font-weight: bold; }
+
+nav ul { display: flex; list-style: none; }
+
+nav ul li a {
+    color: var(--branco);
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Estilo de cada "Slide" */
+.slide {
+    height: 100vh; /* Cada seção ocupa a altura total da tela */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.capa {
+    background-color: var(--azul-principal);
+    color: var(--branco);
+}
+
+.azul-claro {
+    background-color: var(--azul-claro);
+}
+
+/* Títulos e Listas */
+h1 { font-size: 3.5rem; margin-bottom: 10px; }
+h2 { font-size: 2.5rem; color: var(--azul-escuro); margin-bottom: 20px; }
+ul { text-align: left; line-height: 2; }
+
+/* Botão interativo */
+#botaoInterativo {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: var(--branco);
+    color: var(--azul-principal);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#botaoInterativo:hover {
+    transform: scale(1.1);
+}
+
+/* Responsividade para Celular */
+@media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+    nav ul { display: none; } /* Esconde o menu em telas muito pequenas para simplificar */
+}
